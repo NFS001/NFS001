@@ -5,7 +5,7 @@
   <img width="100%" src="assets/motion/hero.gif" alt="Nafis Uddin Chowdhury. From circuits to software to intelligence. Final-year CSE student at BRAC University, Bangladesh.">
 </picture>
 
-[LenDen](#user-content-lenden)&ensp;[Hardware](#user-content-built-beyond-the-screen)&ensp;[NLP results](#user-content-news-headline-classification)&ensp;[Thesis](#user-content-current-research)
+[Software](#user-content-software) · [Hardware](#user-content-hardware) · [ML & NLP](#user-content-ml--nlp) · [Research](#user-content-research)
 
 I'm Nafis, a final-year Computer Science and Engineering student at BRAC University. My journey began with circuits and hardware systems and has grown into building and deploying software, exploring machine learning, and researching how large language models identify and repair software bugs. I'm working toward AI engineering, with a focus on building systems that are useful, reliable and thoughtfully engineered.
 
@@ -57,7 +57,9 @@ Expand a category to see where I used these tools.
 
 </details>
 
-## LenDen
+## Software
+
+### LenDen
 
 **I led frontend development for LenDen**, a bilingual procurement platform for Bangladeshi grocery shops. Shopkeepers can order from multiple suppliers in Bangla or English. I also helped reconcile stock and invoices when deliveries came up short, and tested the inventory and returns workflows.
 
@@ -82,7 +84,73 @@ React · TypeScript · FastAPI · PostgreSQL
 
 </details>
 
-## Built beyond the screen
+### InternPrangon
+
+I led a **four-person team** building an internship platform. I worked on generating résumés from student profiles so applicants could reuse their details. Students can upload CVs and track applications. Admins verify companies.
+
+[Live demo](https://internprangon.vercel.app/) · [Source code](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) · [Launch clip](assets/motion/intern-launch.mp4)  
+React · TypeScript · Express · MongoDB
+
+<a href="assets/source/home.jpg">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/stills/intern.png">
+    <source media="(max-width: 600px)" srcset="assets/motion/intern.gif">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/intern-wide.png">
+    <img width="100%" src="assets/motion/intern-wide.gif" alt="Recorded scroll from the InternPrangon search screen to featured internships.">
+  </picture>
+</a>
+
+[Full-resolution recording](assets/source/intern-browse.mp4) · [Search filters](assets/source/results.jpg)
+
+### CollectQuest
+
+I adapted CollectQuest for phones with a touch joystick and swipe aiming. I also added private one-on-one matches. Players race to collect shapes on procedurally generated terrain.
+
+[Play in browser](https://collectquest.vercel.app/) · [Source code](https://github.com/NFS001/CollectQuest)  
+Three.js · JavaScript · Python · PyOpenGL
+
+<a href="assets/stills/quest.png">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/stills/quest.png">
+    <source media="(max-width: 600px)" srcset="assets/motion/quest.gif">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/quest-wide.png">
+    <img width="100%" src="assets/motion/quest-wide.gif" alt="Recorded CollectQuest gameplay with jumps and side steps on the voxel grid. Use the joystick to move and swipe to aim.">
+  </picture>
+</a>
+
+### Engineering foundations
+
+- **[UniPulse](https://github.com/NFS001/UNIPULSE)** · I used PHP and MySQL to calculate blood inventory from campus donations.
+- **[MiniVSFS](https://github.com/NFS001/MiniVSFS)** · I built C tools to create a filesystem image and add files. A 512 KiB test image contained 128 blocks and 256 inodes.
+- **File Organizer** · I wrote a Python utility that groups loose files into folders by extension. The repository is private.
+
+<details>
+<summary>See the UniPulse interface and a MiniVSFS terminal run</summary>
+
+**UniPulse interface**
+
+![UniPulse homepage template with donation and request actions, rendered locally without donor data.](assets/source/campus.jpg)
+
+**MiniVSFS terminal run**
+
+<a href="assets/stills/mini.png">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/mini.png">
+    <img width="100%" src="assets/motion/mini.gif" alt="Verified MiniVSFS output for a 512 KiB image with 128 blocks and 256 inodes.">
+  </picture>
+</a>
+
+I ran `./mkfs_builder` with `--image fs.img`, `--size-kib 512` and `--inodes 256`.
+
+The builder created **fs.img** with the following layout.
+
+- Total blocks — **128**
+- Inodes — **256**
+- Data blocks — **117**
+
+</details>
+
+## Hardware
 
 These two team projects show how I’ve worked with sensors, from Arduino control to discrete logic. The animations trace the steps using photos and wiring diagrams from our reports.
 
@@ -118,7 +186,7 @@ Moshee-Ur Rahman and I built a thermometer **without a microcontroller**. We amp
 
 [Prototype photo](assets/source/meter.jpg) · [Circuit diagram](assets/source/meter-wiring.jpg)
 
-## Machine learning and NLP
+## ML & NLP
 
 ### News headline classification
 
@@ -165,75 +233,7 @@ I used PCA to visualize the clusters. The colors represent unsupervised groups, 
 
 </details>
 
-## Web and interactive projects
-
-### InternPrangon
-
-I led a **four-person team** building an internship platform. I worked on generating résumés from student profiles so applicants could reuse their details. Students can upload CVs and track applications. Admins verify companies.
-
-[Live demo](https://internprangon.vercel.app/) · [Source code](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) · [Launch clip](assets/motion/intern-launch.mp4)  
-React · TypeScript · Express · MongoDB
-
-<a href="assets/source/home.jpg">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/stills/intern.png">
-    <source media="(max-width: 600px)" srcset="assets/motion/intern.gif">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/intern-wide.png">
-    <img width="100%" src="assets/motion/intern-wide.gif" alt="Recorded scroll from the InternPrangon search screen to featured internships.">
-  </picture>
-</a>
-
-[Full-resolution recording](assets/source/intern-browse.mp4) · [Search filters](assets/source/results.jpg)
-
-### CollectQuest
-
-I adapted CollectQuest for phones with a touch joystick and swipe aiming. I also added private one-on-one matches. Players race to collect shapes on procedurally generated terrain.
-
-[Play in browser](https://collectquest.vercel.app/) · [Source code](https://github.com/NFS001/CollectQuest)  
-Three.js · JavaScript · Python · PyOpenGL
-
-<a href="assets/stills/quest.png">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/stills/quest.png">
-    <source media="(max-width: 600px)" srcset="assets/motion/quest.gif">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/quest-wide.png">
-    <img width="100%" src="assets/motion/quest-wide.gif" alt="Recorded CollectQuest gameplay with jumps and side steps on the voxel grid. Use the joystick to move and swipe to aim.">
-  </picture>
-</a>
-
-## Engineering foundations
-
-- **[UniPulse](https://github.com/NFS001/UNIPULSE)** · I used PHP and MySQL to calculate blood inventory from campus donations.
-- **[MiniVSFS](https://github.com/NFS001/MiniVSFS)** · I built C tools to create a filesystem image and add files. A 512 KiB test image contained 128 blocks and 256 inodes.
-- **File Organizer** · I wrote a Python utility that groups loose files into folders by extension. The repository is private.
-
-<details>
-<summary>See the UniPulse interface and a MiniVSFS terminal run</summary>
-
-**UniPulse interface**
-
-![UniPulse homepage template with donation and request actions, rendered locally without donor data.](assets/source/campus.jpg)
-
-**MiniVSFS terminal run**
-
-<a href="assets/stills/mini.png">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/stills/mini.png">
-    <img width="100%" src="assets/motion/mini.gif" alt="Verified MiniVSFS output for a 512 KiB image with 128 blocks and 256 inodes.">
-  </picture>
-</a>
-
-I ran `./mkfs_builder` with `--image fs.img`, `--size-kib 512` and `--inodes 256`.
-
-The builder created **fs.img** with the following layout.
-
-- Total blocks — **128**
-- Inodes — **256**
-- Data blocks — **117**
-
-</details>
-
-## Current research
+## Research
 
 **Interpreting the Internal Mechanisms of Program Repair** · Undergraduate thesis in progress
 
