@@ -5,9 +5,9 @@
   <img width="100%" src="assets/motion/hero.gif" alt="Nafis Uddin Chowdhury. From circuits to software to intelligence. Final-year CSE student at BRAC University, Bangladesh.">
 </picture>
 
-I'm Nafis, a final-year Computer Science and Engineering student at BRAC University. My journey began with circuits and hardware systems and has grown into building and deploying software, exploring machine learning, and researching how large language models identify and repair software bugs. I'm working toward AI engineering, with a focus on building systems that are useful, reliable and thoughtfully engineered.
+[LenDen](#user-content-lenden)&ensp;[Hardware](#user-content-built-beyond-the-screen)&ensp;[NLP results](#user-content-news-headline-classification)&ensp;[Thesis](#user-content-current-research)
 
-[LenDen](#user-content-lenden)&ensp;[Hardware](#user-content-built-beyond-the-screen)&ensp;[NLP](#user-content-news-headline-classification)&ensp;[Thesis](#user-content-current-research)&ensp;[LinkedIn](https://www.linkedin.com/in/nafis-uddin-chowdhury-49bb71348/)
+I'm Nafis, a final-year Computer Science and Engineering student at BRAC University. My journey began with circuits and hardware systems and has grown into building and deploying software, exploring machine learning, and researching how large language models identify and repair software bugs. I'm working toward AI engineering, with a focus on building systems that are useful, reliable and thoughtfully engineered.
 
 ## My engineering journey
 
@@ -210,7 +210,11 @@ Three.js · JavaScript · Python · PyOpenGL
 <details>
 <summary>See the UniPulse interface and a MiniVSFS terminal run</summary>
 
+**UniPulse interface**
+
 ![UniPulse homepage template with donation and request actions, rendered locally without donor data.](assets/source/campus.jpg)
+
+**MiniVSFS terminal run**
 
 <a href="assets/stills/mini.png">
   <picture>
@@ -218,6 +222,14 @@ Three.js · JavaScript · Python · PyOpenGL
     <img width="100%" src="assets/motion/mini.gif" alt="Verified MiniVSFS output for a 512 KiB image with 128 blocks and 256 inodes.">
   </picture>
 </a>
+
+I ran `./mkfs_builder` with `--image fs.img`, `--size-kib 512` and `--inodes 256`.
+
+The builder created **fs.img** with the following layout.
+
+- Total blocks — **128**
+- Inodes — **256**
+- Data blocks — **117**
 
 </details>
 
