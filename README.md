@@ -7,7 +7,7 @@
 
 I'm Nafis, a final-year Computer Science and Engineering student at BRAC University. My journey began with circuits and hardware systems and has grown into building and deploying software, exploring machine learning, and researching how large language models identify and repair software bugs. I'm working toward AI engineering, with a focus on building systems that are useful, reliable and thoughtfully engineered.
 
-[LenDen](#lenden)&ensp;[Hardware](#built-beyond-the-screen)&ensp;[NLP](#news-headline-classification)&ensp;[Thesis](#current-research)&ensp;[LinkedIn](https://www.linkedin.com/in/nafis-uddin-chowdhury-49bb71348/)
+[LenDen](#user-content-lenden)&ensp;[Hardware](#user-content-built-beyond-the-screen)&ensp;[NLP](#user-content-news-headline-classification)&ensp;[Thesis](#user-content-current-research)&ensp;[LinkedIn](https://www.linkedin.com/in/nafis-uddin-chowdhury-49bb71348/)
 
 ## My engineering journey
 
