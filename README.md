@@ -74,7 +74,9 @@ Built with Hrithik Dev, Ramisha Hossain and Nahid Hassan Lemon.
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>LM35</kbd> <kbd>Analog&nbsp;circuits</kbd> <kbd>Digital&nbsp;logic</kbd>
 
-Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)) and I amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bit reading, which digital logic converts to two decimal digits.
+I built this thermometer with Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)), Tahmid ([@kawnaintahmidbillah-arch](https://github.com/kawnaintahmidbillah-arch)) and Tanvir ([@Tanvir8th](https://github.com/Tanvir8th)).
+
+We amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bit reading, which digital logic converts to two decimal digits.
 
 <p align="center"><a href="assets/projects/meter.jpg"><img width="44%" src="assets/projects/meter.jpg" alt="Our thermometer and two-digit display."></a><a href="assets/projects/meter-wiring.jpg"><img width="54%" src="assets/projects/meter-wiring.jpg" alt="The 4-bit comparator and logic circuit from our report."></a></p>
 
