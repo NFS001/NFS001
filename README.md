@@ -18,9 +18,11 @@ I'm **Nafis**, a final-year Computer Science and Engineering student at BRAC Uni
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>PostgreSQL</kbd>
 
-Our team built **LenDen** so grocery shops in Bangladesh can order from multiple suppliers in Bangla or English. I led the React and TypeScript frontend and built inventory and reorder workflows across the interface, FastAPI and PostgreSQL.
+**LenDen** lets grocery shops in Bangladesh order from multiple suppliers in Bangla or English. I led the React and TypeScript frontend and built inventory and reorder workflows across the interface, FastAPI and PostgreSQL.
 
 I also worked on complaints, returns and payment reconciliation. When a shop accepts two of three packs, stock increases by two and the invoice reflects the accepted quantity.
+
+**Collaborators** · [@kawnaintahmidbillah-arch](https://github.com/kawnaintahmidbillah-arch) · [@sabikdaosum-boop](https://github.com/sabikdaosum-boop) · [@ashfaq-zaman-git](https://github.com/ashfaq-zaman-git)
 
 [Open LenDen](https://lenden-xi.vercel.app/) · [Source](https://github.com/NFS001/LenDen) · [My inventory work](https://github.com/NFS001/LenDen/commit/c0e38cdb28da1f222198ae4f7ad4d557f98e8a7f) · [Short delivery fix](https://github.com/NFS001/LenDen/commit/1c762dfa506e630c2712672c096f4b876b5fb845) · [Reconciliation test](https://github.com/NFS001/LenDen/blob/main/backend/tests/test_invoicing_reconciliation.py#L97-L142) · [Browser tests](https://github.com/NFS001/LenDen/tree/main/frontend/e2e)
 
@@ -36,7 +38,9 @@ I also worked on complaints, returns and payment reconciliation. When a shop acc
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>React</kbd> <kbd>Express</kbd> <kbd>MongoDB</kbd>
 
-I led the four-person **InternPrangon** team and helped turn student profiles into reusable résumés with React, Express and MongoDB.
+**InternPrangon** turns a student profile into a résumé that students can reuse across internship applications. I led the four-person team and helped build the résumé workflow.
+
+**Collaborators** · [@tasnim-eva](https://github.com/tasnim-eva) · [@kawnaintahmidbillah-arch](https://github.com/kawnaintahmidbillah-arch) · [@mfd-7](https://github.com/mfd-7)
 
 <p align="center"><a href="https://internprangon.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/intern.png"><img width="576" src="assets/projects/intern.gif" alt="Recorded tour of the InternPrangon search page."></picture></a></p>
 
@@ -46,7 +50,9 @@ I led the four-person **InternPrangon** team and helped turn student profiles in
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>PHP</kbd> <kbd>MySQL</kbd> <kbd>SQL&nbsp;aggregation</kbd>
 
-I used PHP and MySQL to calculate campus blood supplies from donation records.
+**UniPulse** tracks campus blood supplies. I built the calculation that totals donations from stored records.
+
+**Collaborator** · [@MRL-World](https://github.com/MRL-World)
 
 [![Locally rendered UniPulse homepage template with donation and blood request actions.](assets/projects/campus.jpg)](https://github.com/NFS001/UNIPULSE)
 
@@ -62,21 +68,21 @@ I used PHP and MySQL to calculate campus blood supplies from donation records.
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Arduino</kbd> <kbd>Moisture&nbsp;sensing</kbd> <kbd>Ultrasonic&nbsp;sensing</kbd>
 
-Our team built a touchless bin. An Arduino reads a moisture sensor and tilts a tray to sort wet and dry waste. Two ultrasonic sensors track how full each side is.
+This touchless bin separates wet and dry waste. An Arduino reads a moisture sensor and tilts a tray to direct each item. Two ultrasonic sensors track how full each side is.
+
+**Collaborators** · Hrithik Dev · Ramisha Hossain · Nahid Hassan Lemon
 
 <p align="center"><a href="assets/projects/bin.jpg"><img width="49%" src="assets/projects/bin.jpg" alt="The touchless sorting bin built by our team."></a><a href="assets/projects/bin-wiring.jpg"><img width="49%" src="assets/projects/bin-wiring.jpg" alt="Arduino wiring from our report."></a></p>
 
 [Open prototype photo](assets/projects/bin.jpg) · [Trace the wiring](assets/projects/bin-wiring.jpg)
 
-Built with Hrithik Dev, Ramisha Hossain and Nahid Hassan Lemon.
-
 ### A thermometer without a microcontroller
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>LM35</kbd> <kbd>Analog&nbsp;circuits</kbd> <kbd>Digital&nbsp;logic</kbd>
 
-I built this thermometer with Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)), Tahmid ([@kawnaintahmidbillah-arch](https://github.com/kawnaintahmidbillah-arch)) and Tanvir ([@Tanvir8th](https://github.com/Tanvir8th)).
+The thermometer displays temperature as two decimal digits. An amplifier boosts the LM35 sensor’s signal, and comparators convert it into a 4-bit reading for the display logic.
 
-We amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bit reading, which digital logic converts to two decimal digits.
+**Collaborators** · [@mosheeurrahman](https://github.com/mosheeurrahman) · [@kawnaintahmidbillah-arch](https://github.com/kawnaintahmidbillah-arch) · [@Tanvir8th](https://github.com/Tanvir8th)
 
 <p align="center"><a href="assets/projects/meter.jpg"><img width="44%" src="assets/projects/meter.jpg" alt="Our thermometer and two-digit display."></a><a href="assets/projects/meter-wiring.jpg"><img width="54%" src="assets/projects/meter-wiring.jpg" alt="The 4-bit comparator and logic circuit from our report."></a></p>
 
@@ -94,7 +100,9 @@ We amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bi
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Text&nbsp;preprocessing</kbd> <kbd>BiLSTM</kbd> <kbd>Macro-F1</kbd>
 
-Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)) and I tested how cleaning headlines affected classification across eight models and three preprocessing strategies. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
+How much should you clean a headline before classifying it? This experiment compares three preprocessing strategies across eight models. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
+
+**Collaborator** · [@mosheeurrahman](https://github.com/mosheeurrahman)
 
 | Prep | Acc. | F1 |
 | --- | ---: | ---: |
@@ -112,7 +120,7 @@ Extreme cleaning cost 0.56 percentage points of accuracy versus the best run.
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Binary&nbsp;classification</kbd> <kbd>scikit-learn</kbd> <kbd>SMOTE</kbd> <kbd>ROC-AUC</kbd>
 
-I compared three scikit-learn classifiers with SMOTE on training data only. Logistic regression predicted **72 of 79** pass/fail outcomes correctly on one split (91.14% accuracy, 0.9715 ROC-AUC). The model used two earlier grades. Its accuracy before those grades are available is unknown.
+The models predict whether a student will pass or fail. I compared three scikit-learn classifiers with SMOTE on training data only. Logistic regression predicted **72 of 79** pass/fail outcomes correctly on one split (91.14% accuracy, 0.9715 ROC-AUC). The model used two earlier grades. Its accuracy before those grades are available is unknown.
 
 [Notebook](https://github.com/NFS001/student_performance_prediction/blob/main/CSE422_Project.ipynb) · [Confusion matrix](assets/projects/matrix.jpg) · [K-means clusters](assets/projects/pca.jpg) · [Source](https://github.com/NFS001/student_performance_prediction)
 
@@ -128,7 +136,9 @@ I compared three scikit-learn classifiers with SMOTE on training data only. Logi
 
 *Undergraduate thesis in progress · BRAC University*
 
-Our team of four studies how language models detect, locate and repair bugs. I’m exploring where a model represents a mismatch between code and its requirements, and whether that signal survives a rewrite that preserves behavior.
+This thesis examines how language models detect, locate and repair bugs. I’m exploring where a model represents a mismatch between code and its requirements, and whether that signal survives a rewrite that preserves behavior.
+
+**Research team** · Four undergraduate researchers at BRAC University
 
 ### Try a repair
 
@@ -171,6 +181,8 @@ With three seats left, groups of zero and four are rejected, and a group of thre
 
 Players race to collect shapes on procedurally generated terrain. I added a touch joystick and swipe aiming for phones, plus private one-on-one matches.
 
+**Collaborator** · [@Tanvir8th](https://github.com/Tanvir8th)
+
 <p align="center"><a href="https://collectquest.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/quest.png"><img width="560" src="assets/projects/quest.gif" alt="CollectQuest gameplay on a voxel landscape."></picture></a></p>
 
 [Play CollectQuest](https://collectquest.vercel.app/) · [View the code](https://github.com/NFS001/CollectQuest) · [Watch the recording](assets/projects/quest-play.mp4)
@@ -181,13 +193,13 @@ Players race to collect shapes on procedurally generated terrain. I added a touc
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Python</kbd> <kbd>File&nbsp;automation</kbd>
 
-I wrote a private Python utility to sort files by extension.
+This private Python utility sorts files by extension.
 
 ### MiniVSFS
 
 <sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>C</kbd> <kbd>File&nbsp;systems</kbd> <kbd>Inodes</kbd>
 
-For [MiniVSFS](https://github.com/NFS001/MiniVSFS), I wrote C tools to create a filesystem image and add files.
+[MiniVSFS](https://github.com/NFS001/MiniVSFS) uses two C tools I wrote to create a filesystem image and add files to it.
 
 ~~~sh
 ./mkfs_builder \
