@@ -4,6 +4,7 @@ The pixel scenes and puzzle are original illustrations. The city is a fictional 
 
 The files in assets/projects are unmodified project media and measurements from the [published profile materials](https://github.com/NFS001/NFS001/tree/432f3c07be0c2c3d06153737ff029dcfc76a18ed/assets). The original teams retain credit for their respective projects.
 
+- The nine-second LenDen tour uses five separate project demo screens from the team’s frontend story assets (stock, invoice, route, chat and sales). The animated navigation and transitions are illustrative. Payments and settlements are simulated. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - LenDen screenshots are from the team's demonstration. The cart, reorder, route and receipt are separate examples. The route uses OpenStreetMap data, [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - The smart bin and thermometer photos and diagrams are from the two team reports. The README names the contributors.
 - The headline results table uses the Bi-LSTM rows of the included 24-row CSV. The headline study was a collaboration with Moshee-Ur Rahman. The student prediction figures come from the saved notebook outputs.

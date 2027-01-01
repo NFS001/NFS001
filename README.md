@@ -1,38 +1,56 @@
-<a name="dhaka-loop" id="dhaka-loop"></a>
+<p align="center"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka-m.png"><source media="(max-width: 680px)" srcset="assets/loop/dhaka-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka.png"><img width="100%" src="assets/loop/dhaka.gif" alt="Nafis Uddin Chowdhury — a train crosses the Dhaka Loop at sunset."></picture></p>
 
-<p align="center"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka-m.png"><source media="(max-width: 680px)" srcset="assets/loop/dhaka-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka.png"><img width="100%" src="assets/loop/dhaka.gif" alt="Nafis Uddin Chowdhury — a train crosses the Dhaka Loop at sunset."></picture><br><a href="#user-content-market"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-market-m.png"><img width="20%" src="assets/loop/route-market.png" alt="Market — LenDen grocery orders"></picture></a><a href="#user-content-bench"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-bench-m.png"><img width="20%" src="assets/loop/route-bench.png" alt="Bench — Smart bin and thermometer"></picture></a><a href="#user-content-lab"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-lab-m.png"><img width="20%" src="assets/loop/route-lab.png" alt="Lab — Code repair and headline classification"></picture></a><a href="#user-content-arcade"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-arcade-m.png"><img width="20%" src="assets/loop/route-arcade.png" alt="Arcade — Play CollectQuest"></picture></a><a href="#user-content-campus"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-campus-m.png"><img width="20%" src="assets/loop/route-campus.png" alt="Campus — Campus projects and systems"></picture></a></p>
+<p align="center"><a name="dhaka-loop" id="dhaka-loop"></a><strong>Choose a station</strong> or scroll to explore.</p>
 
-<p align="center"><a href="#user-content-market"><b>LenDen</b></a> &nbsp;|&nbsp; <a href="#user-content-ai-nlp"><b>AI &amp; NLP</b></a> &nbsp;|&nbsp; <a href="#user-content-lab"><b>Research</b></a></p>
+<p align="center"><a href="#user-content-software"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-software-m.png"><img width="20%" src="assets/loop/route-software.png" alt="Software — LenDen, InternPrangon and UniPulse"></picture></a><a href="#user-content-hardware"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-hardware-m.png"><img width="20%" src="assets/loop/route-hardware.png" alt="Hardware — Smart bin and thermometer"></picture></a><a href="#user-content-ai-projects"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-ai-projects-m.png"><img width="20%" src="assets/loop/route-ai-projects.png" alt="AI Projects — Headline classification and student performance"></picture></a><a href="#user-content-research"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-research-m.png"><img width="20%" src="assets/loop/route-research.png" alt="Research — Ongoing thesis on program repair"></picture></a><a href="#user-content-others"><picture><source media="(max-width: 680px)" srcset="assets/loop/route-others-m.png"><img width="20%" src="assets/loop/route-others.png" alt="Others — CollectQuest, MiniVSFS and File Organizer"></picture></a></p>
 
-I'm **Nafis**, a final-year Computer Science and Engineering student at BRAC University. I went from tracing faults on a breadboard to studying how language models debug code. [**Can a model find a bug even when it can’t fix it?**](#user-content-lab)
+I'm **Nafis**, a final-year Computer Science and Engineering student at BRAC University. I went from tracing faults on a breadboard to studying how language models debug code. [**Can a model find a bug even when it can’t fix it?**](#user-content-research)
 
 <h3><sub><img width="26" height="26" align="middle" alt="" src="assets/loop/kit-toolbox.png"></sub>&nbsp; Engineering toolkit</h3>
 
-<p><a href="https://github.com/NFS001/student_performance_prediction/blob/main/CSE422_Project.ipynb"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-python.png"></sub>&nbsp;Python</kbd></a> <a href="https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification/blob/main/Optimum%20Preprocessing.ipynb"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-nlp.png"></sub>&nbsp;NLP</kbd></a> <a href="#user-content-student"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-sklearn.png"></sub>&nbsp;scikit-learn</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/frontend"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-react.png"></sub>&nbsp;React</kbd></a> <a href="https://github.com/NFS001/LenDen/blob/main/frontend/tsconfig.app.json"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-typescript.png"></sub>&nbsp;TypeScript</kbd></a> <a href="https://github.com/NFS001/LenDen/blob/main/backend/app/main.py"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-fastapi.png"></sub>&nbsp;FastAPI</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/backend/migrations"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-postgres.png"></sub>&nbsp;PostgreSQL</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/frontend/e2e"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-testing.png"></sub>&nbsp;Testing</kbd></a> <a href="#user-content-bench"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-arduino.png"></sub>&nbsp;Arduino</kbd></a></p>
+<p><a href="https://github.com/NFS001/student_performance_prediction/blob/main/CSE422_Project.ipynb"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-python.png"></sub>&nbsp;Python</kbd></a> <a href="https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification/blob/main/Optimum%20Preprocessing.ipynb"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-nlp.png"></sub>&nbsp;NLP</kbd></a> <a href="#user-content-student"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-sklearn.png"></sub>&nbsp;scikit-learn</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/frontend"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-react.png"></sub>&nbsp;React</kbd></a> <a href="https://github.com/NFS001/LenDen/blob/main/frontend/tsconfig.app.json"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-typescript.png"></sub>&nbsp;TypeScript</kbd></a> <a href="https://github.com/NFS001/LenDen/blob/main/backend/app/main.py"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-fastapi.png"></sub>&nbsp;FastAPI</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/backend/migrations"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-postgres.png"></sub>&nbsp;PostgreSQL</kbd></a> <a href="https://github.com/NFS001/LenDen/tree/main/frontend/e2e"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-testing.png"></sub>&nbsp;Testing</kbd></a> <a href="#user-content-hardware"><kbd><sub><img width="22" height="22" align="middle" alt="" src="assets/loop/kit-arduino.png"></sub>&nbsp;Arduino</kbd></a></p>
 
-<a name="market" id="market"></a>
+<a name="software" id="software"></a><a name="market" id="market"></a>
 
-<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/market-m.png"><source media="(max-width: 680px)" srcset="assets/loop/market-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/market.png"><img width="100%" src="assets/loop/market.gif" alt="Market — LenDen grocery orders"></picture></h2>
+<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/software-m.png"><source media="(max-width: 680px)" srcset="assets/loop/software-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/software.png"><img width="100%" src="assets/loop/software.gif" alt="Software — LenDen, InternPrangon and UniPulse"></picture></h2>
 
-### LenDen · Short deliveries
+### LenDen · From restocking to payment
 
-A shop orders three packs from two suppliers but receives and accepts only two. **Stock rises by two.** Once the shop confirms receipt, each supplier can invoice only for accepted quantities.
+Our team built **LenDen** so grocery shops in Bangladesh can order from multiple suppliers in Bangla or English. I led the React and TypeScript frontend and built inventory and reorder workflows across the interface, FastAPI and PostgreSQL.
 
-I led the React and TypeScript frontend for **LenDen**, a Bangla and English ordering app for grocery shops in Bangladesh. I helped reconcile short deliveries and tested stock updates and returns.
+I also worked on complaints, returns and payment reconciliation. When a shop accepts two of three packs, stock increases by two and the invoice reflects the accepted quantity.
 
-[Open LenDen](https://lenden-xi.vercel.app/) · [Source](https://github.com/NFS001/LenDen) · [Reconciliation test](https://github.com/NFS001/LenDen/blob/main/backend/tests/test_invoicing_reconciliation.py#L97-L142) · [Browser tests](https://github.com/NFS001/LenDen/tree/main/frontend/e2e)
+[Open LenDen](https://lenden-xi.vercel.app/) · [Source](https://github.com/NFS001/LenDen) · [My inventory work](https://github.com/NFS001/LenDen/commit/c0e38cdb28da1f222198ae4f7ad4d557f98e8a7f) · [Short delivery fix](https://github.com/NFS001/LenDen/commit/1c762dfa506e630c2712672c096f4b876b5fb845) · [Reconciliation test](https://github.com/NFS001/LenDen/blob/main/backend/tests/test_invoicing_reconciliation.py#L97-L142) · [Browser tests](https://github.com/NFS001/LenDen/tree/main/frontend/e2e)
 
-[![LenDen demo cart with three packs from two suppliers and a subtotal of BDT 1,209.](assets/projects/cart.jpg)](assets/projects/cart.jpg)
+<p align="center"><a href="https://lenden-xi.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/lenden.png"><img width="760" src="assets/projects/lenden.gif" alt="LenDen demo showing inventory, payments, delivery routing, order messages and sales by area."></picture></a></p>
 
-[Reorder suggestion](assets/projects/stock.jpg) · [Delivery route](assets/projects/route.jpg) · [Confirmed receipt](assets/projects/receipt.jpg)
+[Demo cart](assets/projects/cart.jpg) · [Reorder suggestion](assets/projects/stock.jpg) · [Delivery route](assets/projects/route.jpg) · [Confirmed receipt](assets/projects/receipt.jpg)
 
-*Separate demo screens. The shortage is illustrative. Online payments and supplier settlements are simulated.*
+*Demo screens with simulated online payments and supplier settlements. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
 
-[Dhaka Loop map](#user-content-dhaka-loop) · [Next stop — Bench](#user-content-bench)
+<a name="apps" id="apps"></a>
 
-<a name="bench" id="bench"></a>
+### InternPrangon · Reusable résumés
 
-<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/bench-m.png"><source media="(max-width: 680px)" srcset="assets/loop/bench-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/bench.png"><img width="100%" src="assets/loop/bench.gif" alt="Bench — Smart bin and thermometer"></picture></h2>
+I led the four-person **InternPrangon** team and helped turn student profiles into reusable résumés with React, Express and MongoDB.
+
+<p align="center"><a href="https://internprangon.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/intern.png"><img width="576" src="assets/projects/intern.gif" alt="Recorded tour of the InternPrangon search page."></picture></a></p>
+
+[Browse internships](https://internprangon.vercel.app/) · [Client and server](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) · [Launch clip](assets/projects/intern-launch.mp4) · [Full recording](assets/projects/intern-browse.mp4)
+
+### UniPulse · Campus blood supplies
+
+I used PHP and MySQL to calculate campus blood supplies from donation records.
+
+[![Locally rendered UniPulse homepage template with donation and blood request actions.](assets/projects/campus.jpg)](https://github.com/NFS001/UNIPULSE)
+
+[Source](https://github.com/NFS001/UNIPULSE) · [Database schema](https://github.com/NFS001/UNIPULSE/blob/main/setup_db.sql) · *Local template preview without donor data.*
+
+<p align="center"><a href="#user-content-others">←&#8202;Others</a> &thinsp;<a href="#user-content-dhaka-loop">↑&#8202;Route&nbsp;map</a> &thinsp;<a href="#user-content-hardware">Hardware&#8202;→</a></p>
+
+<a name="hardware" id="hardware"></a><a name="bench" id="bench"></a>
+
+<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/hardware-m.png"><source media="(max-width: 680px)" srcset="assets/loop/hardware-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/hardware.png"><img width="100%" src="assets/loop/hardware.gif" alt="Hardware — Smart bin and thermometer"></picture></h2>
 
 ### Sorting wet and dry waste
 
@@ -52,11 +70,41 @@ Moshee-Ur Rahman and I amplified an LM35 sensor’s output. Comparators turn the
 
 [Open breadboard photo](assets/projects/meter.jpg) · [Read the circuit diagram](assets/projects/meter-wiring.jpg)
 
-[Dhaka Loop map](#user-content-dhaka-loop) · [Next stop — Lab](#user-content-lab)
+<p align="center"><a href="#user-content-software">←&#8202;Software</a> &thinsp;<a href="#user-content-dhaka-loop">↑&#8202;Route&nbsp;map</a> &thinsp;<a href="#user-content-ai-projects">AI&nbsp;Projects&#8202;→</a></p>
 
-<a name="lab" id="lab"></a>
+<a name="ai-projects" id="ai-projects"></a><a name="campus" id="campus"></a>
 
-<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/lab-m.png"><source media="(max-width: 680px)" srcset="assets/loop/lab-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/lab.png"><img width="100%" src="assets/loop/lab.gif" alt="Lab — Code repair and headline classification"></picture></h2>
+<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/ai-projects-m.png"><source media="(max-width: 680px)" srcset="assets/loop/ai-projects-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/ai-projects.png"><img width="100%" src="assets/loop/ai-projects.gif" alt="AI Projects — Headline classification and student performance"></picture></h2>
+
+<a name="ai-nlp" id="ai-nlp"></a>
+
+### Headline classification · How much should you clean a headline?
+
+Moshee-Ur Rahman and I tested eight models with three preprocessing strategies. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
+
+| Prep | Acc. | F1 |
+| --- | ---: | ---: |
+| None | 91.32% | 91.27% |
+| Optimum | **92.13%** | **92.12%** |
+| Extreme | 91.57% | 91.54% |
+
+Extreme cleaning cost 0.56 percentage points of accuracy versus the best run.
+
+[Team repository](https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification) · [Experiment notebook](https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification/blob/main/Optimum%20Preprocessing.ipynb) · [All 24 results](assets/projects/headlines.csv)
+
+<a name="student" id="student"></a>
+
+### Student performance prediction
+
+I compared three scikit-learn classifiers with SMOTE on training data only. Logistic regression predicted **72 of 79** pass/fail outcomes correctly on one split (91.14% accuracy, 0.9715 ROC-AUC). The model used two earlier grades. Its accuracy before those grades are available is unknown.
+
+[Notebook](https://github.com/NFS001/student_performance_prediction/blob/main/CSE422_Project.ipynb) · [Confusion matrix](assets/projects/matrix.jpg) · [K-means clusters](assets/projects/pca.jpg) · [Source](https://github.com/NFS001/student_performance_prediction)
+
+<p align="center"><a href="#user-content-hardware">←&#8202;Hardware</a> &thinsp;<a href="#user-content-dhaka-loop">↑&#8202;Route&nbsp;map</a> &thinsp;<a href="#user-content-research">Research&#8202;→</a></p>
+
+<a name="research" id="research"></a><a name="lab" id="lab"></a>
+
+<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/research-m.png"><source media="(max-width: 680px)" srcset="assets/loop/research-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/research.png"><img width="100%" src="assets/loop/research.gif" alt="Research — Ongoing thesis on program repair"></picture></h2>
 
 ### Interpreting the Internal Mechanisms of Program Repair in Large Language Models
 
@@ -93,27 +141,11 @@ With three seats left, groups of zero and four are rejected, and a group of thre
 
 </details>
 
-<a name="ai-nlp" id="ai-nlp"></a>
+<p align="center"><a href="#user-content-ai-projects">←&#8202;AI&nbsp;Projects</a> &thinsp;<a href="#user-content-dhaka-loop">↑&#8202;Route&nbsp;map</a> &thinsp;<a href="#user-content-others">Others&#8202;→</a></p>
 
-### AI & NLP · How much should you clean a headline?
+<a name="others" id="others"></a><a name="arcade" id="arcade"></a>
 
-Moshee-Ur Rahman and I tested eight models with three preprocessing strategies. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
-
-| Prep | Acc. | F1 |
-| --- | ---: | ---: |
-| None | 91.32% | 91.27% |
-| Optimum | **92.13%** | **92.12%** |
-| Extreme | 91.57% | 91.54% |
-
-Extreme cleaning cost 0.56 percentage points of accuracy versus the best run.
-
-[Team repository](https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification) · [Experiment notebook](https://github.com/mosheeurrahman/Comparative-Analysis-on-Text-Classification/blob/main/Optimum%20Preprocessing.ipynb) · [All 24 results](assets/projects/headlines.csv)
-
-[Dhaka Loop map](#user-content-dhaka-loop) · [Next stop — Arcade](#user-content-arcade)
-
-<a name="arcade" id="arcade"></a>
-
-<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/arcade-m.png"><source media="(max-width: 680px)" srcset="assets/loop/arcade-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/arcade.png"><img width="100%" src="assets/loop/arcade.gif" alt="Arcade — Play CollectQuest"></picture></h2>
+<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/others-m.png"><source media="(max-width: 680px)" srcset="assets/loop/others-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/others.png"><img width="100%" src="assets/loop/others.gif" alt="Others — CollectQuest, MiniVSFS and File Organizer"></picture></h2>
 
 ### CollectQuest · Racing for shapes
 
@@ -122,38 +154,6 @@ Players race to collect shapes on procedurally generated terrain. I added a touc
 <p align="center"><a href="https://collectquest.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/quest.png"><img width="560" src="assets/projects/quest.gif" alt="CollectQuest gameplay on a voxel landscape."></picture></a></p>
 
 [Play CollectQuest](https://collectquest.vercel.app/) · [View the code](https://github.com/NFS001/CollectQuest) · [Watch the recording](assets/projects/quest-play.mp4)
-
-[Dhaka Loop map](#user-content-dhaka-loop) · [Next stop — Campus](#user-content-campus)
-
-<a name="campus" id="campus"></a>
-
-<h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/campus-m.png"><source media="(max-width: 680px)" srcset="assets/loop/campus-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/campus.png"><img width="100%" src="assets/loop/campus.gif" alt="Campus — Campus projects and systems"></picture></h2>
-
-[Student prediction](#user-content-student) · [Campus apps](#user-content-apps) · [File systems](#user-content-files)
-
-<a name="student" id="student"></a>
-
-### Student performance prediction
-
-I compared three scikit-learn classifiers with SMOTE on training data only. Logistic regression predicted **72 of 79** pass/fail outcomes correctly on one split (91.14% accuracy, 0.9715 ROC-AUC). The model used two earlier grades. Its accuracy before those grades are available is unknown.
-
-[Notebook](https://github.com/NFS001/student_performance_prediction/blob/main/CSE422_Project.ipynb) · [Confusion matrix](assets/projects/matrix.jpg) · [K-means clusters](assets/projects/pca.jpg) · [Source](https://github.com/NFS001/student_performance_prediction)
-
-<a name="apps" id="apps"></a>
-
-### Campus apps
-
-I led the four-person **InternPrangon** team and helped turn student profiles into reusable résumés with React, Express and MongoDB.
-
-<p align="center"><a href="https://internprangon.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/intern.png"><img width="576" src="assets/projects/intern.gif" alt="Recorded tour of the InternPrangon search page."></picture></a></p>
-
-[Browse internships](https://internprangon.vercel.app/) · [Client and server](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) · [Launch clip](assets/projects/intern-launch.mp4) · [Full recording](assets/projects/intern-browse.mp4)
-
-For **UniPulse**, I used PHP and MySQL to calculate campus blood supplies from donation records.
-
-[![Locally rendered UniPulse homepage template with donation and blood request actions.](assets/projects/campus.jpg)](https://github.com/NFS001/UNIPULSE)
-
-[Source](https://github.com/NFS001/UNIPULSE) · [Database schema](https://github.com/NFS001/UNIPULSE/blob/main/setup_db.sql) · *Local template preview without donor data.*
 
 <a name="files" id="files"></a>
 
@@ -170,11 +170,10 @@ I wrote a private Python utility to sort files by extension. For [MiniVSFS](http
 
 My [builder](https://github.com/NFS001/MiniVSFS/blob/main/mkfs_builder.c) produced a 512 KiB image with **128 blocks, 256 inodes and 117 data blocks**.
 
+<p align="center"><a href="#user-content-research">←&#8202;Research</a> &thinsp;<a href="#user-content-dhaka-loop">↑&#8202;Route&nbsp;map</a> &thinsp;<a href="#user-content-software">Software&#8202;→</a></p>
+
 ---
 
 I’m working toward AI engineering. I want to learn how to evaluate agents when a tool fails. When should an agent retry, change course or ask for help?
 
 <a href="https://www.linkedin.com/in/nafis-uddin-chowdhury-49bb71348/"><picture><source media="(max-width: 680px)" srcset="assets/loop/linkedin-m.png"><img width="100%" src="assets/loop/linkedin.png" alt="Connect with Nafis on LinkedIn"></picture></a>
-
-[Return to the route map](#user-content-dhaka-loop)
-
