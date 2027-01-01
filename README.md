@@ -16,6 +16,8 @@ I'm **Nafis**, a final-year Computer Science and Engineering student at BRAC Uni
 
 ### LenDen · From restocking to payment
 
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>PostgreSQL</kbd>
+
 Our team built **LenDen** so grocery shops in Bangladesh can order from multiple suppliers in Bangla or English. I led the React and TypeScript frontend and built inventory and reorder workflows across the interface, FastAPI and PostgreSQL.
 
 I also worked on complaints, returns and payment reconciliation. When a shop accepts two of three packs, stock increases by two and the invoice reflects the accepted quantity.
@@ -32,6 +34,8 @@ I also worked on complaints, returns and payment reconciliation. When a shop acc
 
 ### InternPrangon · Reusable résumés
 
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>React</kbd> <kbd>Express</kbd> <kbd>MongoDB</kbd>
+
 I led the four-person **InternPrangon** team and helped turn student profiles into reusable résumés with React, Express and MongoDB.
 
 <p align="center"><a href="https://internprangon.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/intern.png"><img width="576" src="assets/projects/intern.gif" alt="Recorded tour of the InternPrangon search page."></picture></a></p>
@@ -39,6 +43,8 @@ I led the four-person **InternPrangon** team and helped turn student profiles in
 [Browse internships](https://internprangon.vercel.app/) · [Client and server](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) · [Launch clip](assets/projects/intern-launch.mp4) · [Full recording](assets/projects/intern-browse.mp4)
 
 ### UniPulse · Campus blood supplies
+
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>PHP</kbd> <kbd>MySQL</kbd> <kbd>SQL&nbsp;aggregation</kbd>
 
 I used PHP and MySQL to calculate campus blood supplies from donation records.
 
@@ -54,6 +60,8 @@ I used PHP and MySQL to calculate campus blood supplies from donation records.
 
 ### Sorting wet and dry waste
 
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Arduino</kbd> <kbd>Moisture&nbsp;sensing</kbd> <kbd>Ultrasonic&nbsp;sensing</kbd>
+
 Our team built a touchless bin. An Arduino reads a moisture sensor and tilts a tray to sort wet and dry waste. Two ultrasonic sensors track how full each side is.
 
 <p align="center"><a href="assets/projects/bin.jpg"><img width="49%" src="assets/projects/bin.jpg" alt="The touchless sorting bin built by our team."></a><a href="assets/projects/bin-wiring.jpg"><img width="49%" src="assets/projects/bin-wiring.jpg" alt="Arduino wiring from our report."></a></p>
@@ -64,7 +72,9 @@ Built with Hrithik Dev, Ramisha Hossain and Nahid Hassan Lemon.
 
 ### A thermometer without a microcontroller
 
-Moshee-Ur Rahman and I amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bit reading, which digital logic converts to two decimal digits.
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>LM35</kbd> <kbd>Analog&nbsp;circuits</kbd> <kbd>Digital&nbsp;logic</kbd>
+
+Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)) and I amplified an LM35 sensor’s output. Comparators turn the voltage into a 4-bit reading, which digital logic converts to two decimal digits.
 
 <p align="center"><a href="assets/projects/meter.jpg"><img width="44%" src="assets/projects/meter.jpg" alt="Our thermometer and two-digit display."></a><a href="assets/projects/meter-wiring.jpg"><img width="54%" src="assets/projects/meter-wiring.jpg" alt="The 4-bit comparator and logic circuit from our report."></a></p>
 
@@ -78,9 +88,11 @@ Moshee-Ur Rahman and I amplified an LM35 sensor’s output. Comparators turn the
 
 <a name="ai-nlp" id="ai-nlp"></a>
 
-### Headline classification · How much should you clean a headline?
+### Natural language processing (NLP) · Headline classification
 
-Moshee-Ur Rahman and I tested eight models with three preprocessing strategies. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Text&nbsp;preprocessing</kbd> <kbd>BiLSTM</kbd> <kbd>Macro-F1</kbd>
+
+Moshee-Ur Rahman ([@mosheeurrahman](https://github.com/mosheeurrahman)) and I tested how cleaning headlines affected classification across eight models and three preprocessing strategies. I prepared the comparisons and figures. Here’s BiLSTM accuracy and macro-F1 on **12,000 held-out headlines**.
 
 | Prep | Acc. | F1 |
 | --- | ---: | ---: |
@@ -94,7 +106,9 @@ Extreme cleaning cost 0.56 percentage points of accuracy versus the best run.
 
 <a name="student" id="student"></a>
 
-### Student performance prediction
+### Supervised learning · Student performance prediction
+
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Binary&nbsp;classification</kbd> <kbd>scikit-learn</kbd> <kbd>SMOTE</kbd> <kbd>ROC-AUC</kbd>
 
 I compared three scikit-learn classifiers with SMOTE on training data only. Logistic regression predicted **72 of 79** pass/fail outcomes correctly on one split (91.14% accuracy, 0.9715 ROC-AUC). The model used two earlier grades. Its accuracy before those grades are available is unknown.
 
@@ -107,6 +121,8 @@ I compared three scikit-learn classifiers with SMOTE on training data only. Logi
 <h2><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/research-m.png"><source media="(max-width: 680px)" srcset="assets/loop/research-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/research.png"><img width="100%" src="assets/loop/research.gif" alt="Research — Ongoing thesis on program repair"></picture></h2>
 
 ### Interpreting the Internal Mechanisms of Program Repair in Large Language Models
+
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>LLMs</kbd> <kbd>Mechanistic&nbsp;interpretability</kbd> <kbd>Program&nbsp;repair</kbd>
 
 *Undergraduate thesis in progress · BRAC University*
 
@@ -149,6 +165,8 @@ With three seats left, groups of zero and four are rejected, and a group of thre
 
 ### CollectQuest · Racing for shapes
 
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Touch&nbsp;controls</kbd> <kbd>Multiplayer&nbsp;networking</kbd>
+
 Players race to collect shapes on procedurally generated terrain. I added a touch joystick and swipe aiming for phones, plus private one-on-one matches.
 
 <p align="center"><a href="https://collectquest.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/quest.png"><img width="560" src="assets/projects/quest.gif" alt="CollectQuest gameplay on a voxel landscape."></picture></a></p>
@@ -157,9 +175,17 @@ Players race to collect shapes on procedurally generated terrain. I added a touc
 
 <a name="files" id="files"></a>
 
-### File systems and utilities
+### File Organizer
 
-I wrote a private Python utility to sort files by extension. For [MiniVSFS](https://github.com/NFS001/MiniVSFS), I wrote C tools to create a filesystem image and add files.
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>Python</kbd> <kbd>File&nbsp;automation</kbd>
+
+I wrote a private Python utility to sort files by extension.
+
+### MiniVSFS
+
+<sub><img width="20" height="20" alt="" src="assets/loop/kit-toolbox.png"></sub> <kbd>C</kbd> <kbd>File&nbsp;systems</kbd> <kbd>Inodes</kbd>
+
+For [MiniVSFS](https://github.com/NFS001/MiniVSFS), I wrote C tools to create a filesystem image and add files.
 
 ~~~sh
 ./mkfs_builder \
