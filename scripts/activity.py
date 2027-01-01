@@ -1,4 +1,4 @@
-"""Render 84 public calendar days, oldest column first, newest day bottom right."""
+"""Render the rolling 12-week public contribution total."""
 from datetime import date, timedelta
 from pathlib import Path
 import re
@@ -16,19 +16,12 @@ for cell in re.findall(r'<td [^>]*data-date=[^>]*>', html):
 end = max(days)
 values = [days[end - timedelta(days=i)] for i in reversed(range(84))]
 total = sum(values)
-colors = ["#463965", "#9963ae", "#ee7390", "#ffac64", "#fff1ae"]
-svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="420" height="80" viewBox="0 0 420 80">
-<title>{total} GitHub contributions in 12 weeks ending {end}</title>
-<path fill="#241a40" d="M5 0H415V5H420V75H415V80H5V75H0V5H5Z"/>
-<path fill="#ffac64" d="M0 5H5V75H0Z"/>
-<g font-family="monospace" font-weight="bold">
-<text x="18" y="35" font-size="23" fill="#fff1ae">{total} contributions</text>
-<text x="19" y="62" font-size="17" fill="#ffa5ad">LAST 12 WEEKS</text>
-</g>"""]
-for i, n in enumerate(values):
-    level = sum(n >= t for t in (1, 3, 6, 10))
-    svg.append(f'<rect x="{295+i//7*9}" y="{9+i%7*9}" width="7" height="7" fill="{colors[level]}"/>')
-svg.append("</svg>")
+svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="236" height="26" viewBox="0 0 236 26">
+<title>{total} contributions in the last 12 weeks</title>
+<path fill="#241a40" d="M3 0H233V3H236V23H233V26H3V23H0V3H3Z"/>
+<text x="118" y="17" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="12" fill="#fff1ae">{total} contributions<tspan fill="#ffa5ad"> &#183; last 12 weeks</tspan></text>
+</svg>
+"""
 target = Path(__file__).resolve().parents[1] / "assets/loop/activity.svg"
-target.write_bytes(("\n".join(svg) + "\n").encode())
+target.write_bytes(svg.encode())
 print(total, end)
