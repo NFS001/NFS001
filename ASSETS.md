@@ -1,4 +1,23 @@
-# Asset notes
+# Project evidence
+
+The pixel scenes and puzzle are original illustrations. The city is a fictional route through Dhaka. The patch exercise is a toy example for the reader, independent of any thesis findings.
+
+The files in assets/projects are unmodified project media and measurements from the [published profile materials](https://github.com/NFS001/NFS001/tree/432f3c07be0c2c3d06153737ff029dcfc76a18ed/assets). The original teams retain credit for their respective projects.
+
+- LenDen screenshots are from the team's demonstration. The cart, reorder, route and receipt are separate examples. The route uses OpenStreetMap data, [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+- The smart bin and thermometer photos and diagrams are from the two team reports. The README names the contributors.
+- The headline results table uses the Bi-LSTM rows of the included 24-row CSV. The headline study was a collaboration with Moshee-Ur Rahman. The student prediction figures come from the saved notebook outputs.
+- CollectQuest and InternPrangon loops are the project recordings without the earlier profile captions. MP4 files and reduced-motion stills are also included.
+- The UniPulse template preview was rendered locally without donor records. MiniVSFS output reflects a verified image build.
+
+The files in assets/loop contain the custom chapter illustrations, route map, souvenir and motion alternatives.
+
+---
+
+## Previous profile artwork and build notes
+
+The files in the original motion, stills, icons and source folders are retained for reference. The scripts below rebuild that earlier design.
+
 
 The README uses relative files. Everything needed to display the profile is in `assets/`. Files in `source/` are selected visual inputs and a results table. Files in `stills/` include poster frames and mobile diagrams. GIFs are silent.
 
