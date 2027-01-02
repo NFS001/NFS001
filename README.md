@@ -1,5 +1,3 @@
-<p align="center"><picture><source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka-m.png"><source media="(max-width: 680px)" srcset="assets/loop/dhaka-m.gif"><source media="(prefers-reduced-motion: reduce)" srcset="assets/loop/dhaka.png"><img width="100%" src="assets/loop/dhaka.gif" alt="Nafis Uddin Chowdhury — a train crosses the Dhaka Loop at sunset."></picture></p>
-
 <p align="center"><a href="https://github.com/NFS001?tab=overview#js-contribution-activity"><img align="middle" width="236" src="assets/loop/activity.svg" alt="GitHub contributions over the last 12 weeks. Open contribution activity."></a></p>
 
 <p align="center"><a name="dhaka-loop" id="dhaka-loop"></a><strong>Choose a station</strong> or scroll to explore.</p>
